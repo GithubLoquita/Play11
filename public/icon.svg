@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#0B192C"/>
+  <rect x="36" y="36" width="440" height="440" rx="72" stroke="#1E3459" stroke-width="6"/>
+  <rect x="164" y="138" width="24" height="236" rx="12" fill="#FFFFFF"/>
+  <rect x="244" y="138" width="24" height="236" rx="12" fill="#FFFFFF"/>
+  <rect x="324" y="138" width="24" height="236" rx="12" fill="#FFFFFF"/>
+  <rect x="164" y="114" width="104" height="18" rx="9" fill="#16A34A"/>
+  <rect x="276" y="114" width="72" height="18" rx="9" fill="#EA580C"/>
+  <circle cx="256" cy="316" r="46" fill="#EA580C"/>
+  <path d="M222 292c22 14 46 34 68 58" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="6 8"/>
+  <text x="256" y="438" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="60" letter-spacing="4">PLAY11</text>
+</svg>
