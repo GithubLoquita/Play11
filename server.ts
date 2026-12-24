@@ -74,8 +74,13 @@ async function bootstrap() {
     const vite = await createViteServer({
       server: {
         middlewareMode: true,
+        allowedHosts: true,
         hmr: false,
         watch: null,
+        ws: {
+          server,
+          path: '/__vite_hmr',
+        },
       },
       appType: 'spa',
     });
